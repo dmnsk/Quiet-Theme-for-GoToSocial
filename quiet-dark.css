@@ -124,6 +124,7 @@ button, .button, input[type="submit"] { border-radius: 999px; }
 
 .page-header > a {
   position: relative;
+  height: 100%;
   flex-wrap: nowrap;
   justify-content: flex-start;
   align-items: center;
@@ -596,7 +597,6 @@ button, .button, input[type="submit"] { border-radius: 999px; }
 
 .page-header > a::after {
   content: "Go to start page";
-  top: calc(100% + 0.5rem);
   left: 0;
 }
 
@@ -846,7 +846,7 @@ button, .button, input[type="submit"] { border-radius: 999px; }
 }
 
 .status .status-info .stats-item .fa { font-size: 1.05rem; }
-.status .status-info .stats-item .fa-star::before { content: "\f08a"; }
+.status .status-info .stats-item .fa-star::before { content: "\f006"; position: relative; top: 0.09em; } 
 .status .status-info .stats-item .fa-reply-all::before { content: "\f0e5"; }
 .status .status-info .stats-item .fa-retweet::before { content: "\f079"; }
 
