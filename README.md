@@ -17,7 +17,7 @@ See it live on my [GoToSocial instance](https://social.domanske.de).
 
 ## Compatibility
 
-Tested with [GoToSocial](https://codeberg.org/superseriousbusiness/gotosocial) **0.22.3**. Other versions may work, but changes to GoToSocial's HTML or CSS can affect the theme.
+Tested with [GoToSocial](https://codeberg.org/superseriousbusiness/gotosocial) **0.22.6**. Other versions may work, but changes to GoToSocial's HTML or CSS can affect the theme.
 
 ## Install
 
